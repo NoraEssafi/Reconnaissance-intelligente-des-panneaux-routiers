@@ -1,0 +1,26 @@
+{
+  "CNN": {
+    "checkpoint": "models/CNN_GTSRB.keras",
+    "notebook": "CNN_mini_projet.ipynb",
+    "size": 64,
+    "scale": "divide_255"
+  },
+  "ResNet50": {
+    "checkpoint": "models/resnet50_gtsrb.keras",
+    "notebook": "ResNet50_GTSRB.ipynb",
+    "size": 64,
+    "scale": "divide_255"
+  },
+  "MobileNetV3": {
+    "checkpoint": "models/mobilenetv3_gtsrb.keras",
+    "notebook": "MobileNetV3_GTSRB.ipynb",
+    "size": 64,
+    "scale": "uint8_255"
+  },
+  "ViT": {
+    "checkpoint": "models/ViT_GTSRB.keras",
+    "notebook": "ViT_GTSRB.ipynb",
+    "size": 64,
+    "scale": "uint8_255"
+  }
+}
